@@ -10,13 +10,14 @@ Orientados a Mensajes: Los sistemas reactivos confían en el intercambio de mens
 
 Ejemplo de Código Reactivo en Scala:
 
-scala
-Copy code
-class CustomIterator(collection: List[Int]) {
-  private var index = 0
+class CustomIterator(collection: List[Int]) 
+{
+  var index = 0
 
-  def next(): Option[Int] = {
-    if (hasNext()) {
+  def next(): Option[Int] = 
+  {
+    if (hasNext()) 
+    {
       val result = Some(collection(index))
       index += 1
       result
@@ -27,9 +28,7 @@ class CustomIterator(collection: List[Int]) {
 }
 
 val customIterator = new CustomIterator(List(1, 2, 3, 4))
-println(customIterator.next(), customIterator.hasNext()) // (Some(1), true)
-
-Este código define una clase CustomIterator que implementa un iterador personalizado para una colección en Scala. Los métodos next y hasNext son análogos a los del ejemplo en JavaScript, ilustrando el concepto de reactividad donde el iterador reacciona a los cambios en su estado interno.
+println(s"${customIterator.next()}, ${customIterator.hasNext()}")
 
 
 Fuentes:
